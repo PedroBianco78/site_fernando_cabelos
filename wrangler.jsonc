@@ -1,0 +1,12 @@
+{
+  // Configuração da Cloudflare (Workers com arquivos estáticos).
+  // O build (npm run build) gera a pasta dist; o "npx wrangler deploy" publica essa pasta.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "site-fernando-cabelos",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./dist",
+    // Site de página única: endereços como /servicos voltam para o index.html.
+    "not_found_handling": "single-page-application"
+  }
+}
