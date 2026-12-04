@@ -15,7 +15,7 @@ import type {
  * Store de demonstração: tudo vive em memória e é espelhado no sessionStorage
  * (some ao fechar a aba). Será substituído por um backend real depois.
  */
-const STORAGE_KEY = "fw-state-v1";
+const STORAGE_KEY = "fw-state-v2";
 
 function createInitialState(): DemoState {
   return {

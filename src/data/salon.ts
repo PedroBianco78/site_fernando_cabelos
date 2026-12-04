@@ -37,7 +37,7 @@ export const SALON = {
 export const CATEGORIES: Category[] = [
   {
     id: "mechas",
-    name: "Loiros e Mechas",
+    name: "Loiros e Morenas Iluminadas",
     tagline:
       "Técnicas de iluminação e coloração para criar tons personalizados, dimensões e luminosidade, respeitando as características de cada cabelo.",
   },

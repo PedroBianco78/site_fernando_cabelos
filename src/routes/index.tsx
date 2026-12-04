@@ -24,7 +24,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Fernando Werner Cabeleireiro — Seu cabelo, sua melhor versão | Jacareí - SP" },
-      { name: "description", content: "Loiros e mechas, cortes, progressiva e tratamentos capilares em Jacareí - SP. Conheça o salão e agende seu horário online." },
+      { name: "description", content: "Loiros e morenas iluminadas, cortes, progressiva e tratamentos capilares em Jacareí - SP. Conheça o salão e agende seu horário online." },
       { property: "og:title", content: "Fernando Werner Cabeleireiro — Seu cabelo, sua melhor versão" },
       { property: "og:description", content: "Cortes, cor e rituais de cuidado em Jacareí. Agende online." },
       { property: "og:type", content: "website" },

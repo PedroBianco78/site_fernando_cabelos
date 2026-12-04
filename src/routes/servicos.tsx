@@ -15,10 +15,10 @@ export const Route = createFileRoute("/servicos")({
       { title: "Serviços e preços — Fernando Werner Cabeleireiro" },
       {
         name: "description",
-        content: "Loiros e mechas, cortes, progressiva e tratamentos capilares: veja preços e duração estimada de cada serviço do salão.",
+        content: "Loiros e morenas iluminadas, cortes, progressiva e tratamentos capilares: veja preços e duração estimada de cada serviço do salão.",
       },
       { property: "og:title", content: "Serviços e preços — Fernando Werner Cabeleireiro" },
-      { property: "og:description", content: "Preços e duração de loiros e mechas, cortes, progressiva e tratamentos capilares." },
+      { property: "og:description", content: "Preços e duração de loiros e morenas iluminadas, cortes, progressiva e tratamentos capilares." },
     ],
   }),
   component: ServicesPage,
@@ -65,8 +65,8 @@ function ServicesPage() {
   return (
     <SiteLayout>
       <PageIntro
-        eyebrow="Serviços"
-        title={<>Menu de <em className="text-gold">serviços</em></>}
+        eyebrow="Procedimentos"
+        title={<>Nossas <em className="text-gold">especialidades</em></>}
         description="Todos os serviços incluem finalização. Os valores indicados são iniciais e o preço final é definido na consultoria, conforme comprimento e volume do cabelo."
       />
 
