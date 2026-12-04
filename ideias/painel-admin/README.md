@@ -44,3 +44,7 @@ online de verdade, cadastro de clientes e login).
 
 Dependências usadas só pelo painel e que continuam instaladas no projeto: `recharts`
 (gráfico da visão geral), `@radix-ui/react-select` e `@radix-ui/react-switch`.
+
+### Dados de exemplo
+
+- `seed.ts` — clientes e agenda fictícios que o painel usava na demonstração. Ficam só aqui, fora do site publicado.

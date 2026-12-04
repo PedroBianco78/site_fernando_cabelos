@@ -138,7 +138,6 @@ function Footer() {
       <div className="border-t border-border/70">
         <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-6 text-xs text-muted-foreground md:flex-row md:justify-between md:px-10">
           <p>© {new Date().getFullYear()} {SALON.name}. Todos os direitos reservados.</p>
-          <p>Versão de demonstração — preços e agenda ilustrativos.</p>
         </div>
       </div>
     </footer>

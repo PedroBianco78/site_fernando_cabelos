@@ -1,6 +1,5 @@
 import { useRef, useSyncExternalStore } from "react";
-import { CATEGORIES, DEFAULT_DAYS_OFF, DEFAULT_HOURS, PORTFOLIO, SERVICES } from "@/data/salon";
-import { SEED_CLIENTS, seedAppointments } from "./seed";
+import { CATEGORIES, DEFAULT_DAYS_OFF, DEFAULT_HOURS, SERVICES } from "@/data/salon";
 import type {
   Appointment,
   BusinessHours,
@@ -16,15 +15,15 @@ import type {
  * Store de demonstração: tudo vive em memória e é espelhado no sessionStorage
  * (some ao fechar a aba). Será substituído por um backend real depois.
  */
-const STORAGE_KEY = "fw-demo-state-v28";
+const STORAGE_KEY = "fw-state-v1";
 
 function createInitialState(): DemoState {
   return {
     categories: CATEGORIES,
     services: SERVICES,
-    portfolio: PORTFOLIO,
-    clients: SEED_CLIENTS,
-    appointments: seedAppointments(new Date()),
+    portfolio: [],
+    clients: [],
+    appointments: [],
     hours: DEFAULT_HOURS,
     daysOff: DEFAULT_DAYS_OFF,
     sessionClientId: null,

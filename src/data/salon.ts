@@ -10,13 +10,6 @@ import raizImg from "@/assets/coloracao-raiz.jpg";
 import progressiva1Img from "@/assets/progressiva-1.jpg";
 import progressivaLoira2Img from "@/assets/progressiva-loira-2.jpg";
 import progressivaMorenaImg from "@/assets/progressiva-morena.jpg";
-import heroImg from "@/assets/hero.jpg";
-import blondeImg from "@/assets/portfolio-blonde.jpg";
-import bobImg from "@/assets/portfolio-bob.jpg";
-import bridalImg from "@/assets/portfolio-bridal.jpg";
-import copperImg from "@/assets/portfolio-copper.jpg";
-import curlsImg from "@/assets/portfolio-curls.jpg";
-import cutImg from "@/assets/portfolio-cut.jpg";
 import treatmentImg from "@/assets/portfolio-treatment.jpg";
 import salao1Img from "@/assets/salao-1.jpg";
 import salao2Img from "@/assets/salao-2.jpg";
@@ -24,21 +17,9 @@ import type {
   BusinessHours,
   Category,
   DayOff,
-  PortfolioItem,
   Service,
 } from "@/lib/demo/types";
 
-export const IMAGES = {
-  hero: heroImg,
-  bob: bobImg,
-  copper: copperImg,
-  bridal: bridalImg,
-  treatment: treatmentImg,
-  curls: curlsImg,
-  blonde: blondeImg,
-  cut: cutImg,
-  salon: salao1Img,
-};
 
 export const SALON = {
   name: "Fernando Werner Cabeleireiro",
@@ -107,15 +88,6 @@ export const SERVICES: Service[] = [
   { id: "s-progressiva-morenas", categoryId: "progressiva", name: "Progressiva Premium — Morenas", description: "Alinhamento capilar para cabelos castanhos e escuros, com redução de volume e fios mais alinhados.", priceCents: 29000, durationMin: 240, durationFromMin: 180, image: progressivaMorenaImg, active: true, priceFrom: true },
 ];
 
-export const PORTFOLIO: PortfolioItem[] = [
-  { id: "p1", categoryId: "mechas", title: "Balayage mel", description: "Base natural com iluminação em tom mel e ondas soltas.", image: heroImg, featured: true },
-  { id: "p2", categoryId: "corte", title: "Bob polido", description: "Corte na altura do queixo com linha reta e acabamento espelhado.", image: bobImg, featured: true },
-  { id: "p3", categoryId: "mechas", title: "Cobre luminoso", description: "Coloração global acobreada com gloss de brilho.", image: copperImg, featured: true },
-  { id: "p5", categoryId: "mechas", title: "Babylights bege", description: "Loiro bege construído com mechas finíssimas.", image: blondeImg, featured: false },
-  { id: "p6", categoryId: "tratamentos", title: "Ritual de reconstrução", description: "Tratamento com máscara nutritiva e massagem relaxante.", image: treatmentImg, featured: false },
-  { id: "p7", categoryId: "mechas", title: "Cachos caramelo", description: "Pontos de luz caramelo respeitando a curvatura natural.", image: curlsImg, featured: true },
-  { id: "p8", categoryId: "corte", title: "Corte em camadas longas", description: "Camadas suaves para movimento sem perder comprimento.", image: cutImg, featured: false },
-];
 
 export const SALON_IMAGES = [
   { src: salao1Img, alt: "Estações de atendimento do salão, com cadeiras e espelhos iluminados", position: "55% 62%" },
