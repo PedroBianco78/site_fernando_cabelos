@@ -51,9 +51,9 @@ function HomePage() {
 
 function Hero() {
   return (
-    <section className="hero-gradient relative min-h-[100svh] overflow-hidden">
-      <div className="grid min-h-[100svh] md:grid-cols-[1fr_1.05fr]">
-        <div className="relative z-10 flex flex-col justify-end px-5 pt-32 pb-12 md:justify-center md:px-10 md:pt-22 md:pb-0 lg:pl-[max(2.5rem,calc((100vw-80rem)/2+2.5rem))]">
+    <section className="relative overflow-hidden bg-[var(--hero-mid)] md:min-h-[100svh] md:hero-gradient">
+      <div className="grid md:min-h-[100svh] md:grid-cols-[1fr_1.05fr]">
+        <div className="relative z-10 -mt-14 flex flex-col px-5 pb-14 md:mt-0 md:justify-center md:px-10 md:pt-22 md:pb-0 lg:pl-[max(2.5rem,calc((100vw-80rem)/2+2.5rem))]">
           <p className="eyebrow mb-6 animate-fade-up">Cabeleireiro · Jacareí, SP</p>
           <h1 className="animate-fade-up text-[3rem] leading-[0.95] [animation-delay:100ms] sm:text-6xl lg:text-[5.5rem]">
             Seu cabelo,
@@ -76,7 +76,8 @@ function Hero() {
           </div>
         </div>
 
-        <div className="absolute inset-0 overflow-hidden md:relative">
+        {/* celular: foto em cima e texto embaixo; computador: foto à direita */}
+        <div className="relative order-first h-[58svh] overflow-hidden md:order-none md:h-auto">
           <img
             src={heroImg}
             alt="Cliente com loiro acinzentado em camadas"
@@ -84,8 +85,10 @@ function Hero() {
             height={1242}
             className="size-full animate-slow-zoom object-cover object-[65%_40%]"
           />
-          {/* mobile legibility veil */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[var(--hero-mid)] via-[var(--hero-mid)]/80 to-transparent md:hidden" />
+          {/* celular: faixa clara no topo para o logo do cabeçalho ficar legível */}
+          <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[var(--hero-light)]/90 to-transparent md:hidden" />
+          {/* celular: a foto se dissolve no fundo liso onde fica o texto */}
+          <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[var(--hero-mid)] via-[var(--hero-mid)]/60 to-transparent md:hidden" />
           {/* desktop: funde a borda esquerda da foto com o gradiente do fundo */}
           <div className="absolute inset-y-0 left-0 hidden w-2/5 bg-gradient-to-r from-[var(--hero-mid)] via-[var(--hero-mid)]/50 to-transparent md:block" />
         </div>
