@@ -13,6 +13,7 @@ import {
 import heroImg from "@/assets/hero-novo.jpg";
 import professionalImg from "@/assets/professional.jpg";
 import { Button } from "@/components/ui/button";
+import { GoogleReviews } from "@/components/site/GoogleReviews";
 import { InstagramPosts } from "@/components/site/InstagramPosts";
 import { LogoImage } from "@/components/site/Logo";
 import { SectionHeading } from "@/components/site/SectionHeading";
@@ -42,6 +43,7 @@ function HomePage() {
       <ServicesPreview />
       <PortfolioPreview />
       <HowItWorks />
+      <GoogleReviews />
       <Contact />
     </SiteLayout>
   );

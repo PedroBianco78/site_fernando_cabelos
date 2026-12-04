@@ -32,6 +32,8 @@ export const SALON = {
   whatsappHref: "https://wa.me/5512988987872",
   instagram: "@fernandohwerner",
   instagramHref: "https://www.instagram.com/fernandohwerner/",
+  /** Perfil do salão no Google (avaliações). Trocar pelo link oficial de avaliação (g.page/r/…/review) quando houver. */
+  googleReviewsHref: "https://www.google.com/maps/search/?api=1&query=Studiio%20Diego%20Werner%20Jacare%C3%AD",
 };
 
 export const CATEGORIES: Category[] = [
