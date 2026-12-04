@@ -1,0 +1,13 @@
+# Cloudflare Pages — cabeçalhos HTTP
+# Arquivos do build têm hash no nome: podem ficar em cache por 1 ano.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Página principal: sempre revalida, para as atualizações aparecerem na hora.
+/index.html
+  Cache-Control: no-cache
+
+# Segurança básica
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
